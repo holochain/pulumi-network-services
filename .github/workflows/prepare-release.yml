@@ -55,7 +55,7 @@ jobs:
           persist-credentials: false
 
       - name: Install git-cliff
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+        uses: taiki-e/install-action@073e1fd0bc889c9aee68dbaaa927cde1b5653a83 # v2.90.11
         with:
           tool: git-cliff@2.12.0
 
@@ -98,7 +98,7 @@ jobs:
           echo "Prepared $version" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Create a release pull request
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           # Not GITHUB_TOKEN: pull requests it opens do not trigger workflows, so
           # the required ci_pass check would never run and the PR could not merge.
